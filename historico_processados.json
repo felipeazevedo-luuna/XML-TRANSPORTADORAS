@@ -1,5 +1,5 @@
 {
-  "ultima_execucao": "2026-12-21T14:32:23.582944",
+  "ultima_execucao": "2026-12-21T15:02:34.708115",
   "docnames_processados": [
     "FREE-SAL-ORD-26102926b10a1a",
     "FREE-SAL-ORD-261030907a64c7",
@@ -4488,6 +4488,7 @@
     "SAL-ORD-2612199d99f9f2",
     "SAL-ORD-261219b4fa87c0",
     "SAL-ORD-261219ba47466a",
+    "SAL-ORD-261219bc3b2541",
     "SAL-ORD-261219c2bf043d",
     "SAL-ORD-261219c4a679fc",
     "SAL-ORD-261219c63b1bfe",
@@ -4525,8 +4526,10 @@
     "SAL-ORD-261220ffbdf32e",
     "SAL-ORD-2612210ba67bd0",
     "SAL-ORD-26122116df307a",
+    "SAL-ORD-261221183be4a9",
     "SAL-ORD-26122121f5e625",
     "SAL-ORD-2612216274c09a",
-    "SAL-ORD-26122187fe1b1a"
+    "SAL-ORD-26122187fe1b1a",
+    "SAL-ORD-261221f8962ff7"
   ]
 }
